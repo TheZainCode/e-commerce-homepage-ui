@@ -3,8 +3,8 @@
 A modern, clean, and fully responsive E-Commerce homepage UI designed with accessible layouts and interactive front-end components.
 
 ## 🚀 Live Demo
-[Live Demo Link (Netlify)](آپ_کا_NETLIFY_LINK)
-
+[Live Demo Link (Netlify)](ecommercehomepage.netlify.app)
+[Live Demo Link (Vercel)](https://e-commerce-homepage-ui.vercel.app/)
 ## ✨ Features
 - **Responsive Layout:** Optimized for Mobile, Tablet, and Desktop screens.
 - **Modern UI Elements:** Hero section, product showcase grid, and promotional banners.
